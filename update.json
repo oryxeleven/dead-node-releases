@@ -1,0 +1,10 @@
+{
+  "version": "0.4.0",
+  "notes": "Quiet in the background, its own window and an icon near the clock, and updates from inside the app.",
+  "published": "2026-12-05",
+  "windows": {
+    "url": "https://raw.githubusercontent.com/oryxeleven/dead-node-releases/main/Dead-Node-Setup-0.4.0.exe",
+    "sha256": "0f8d0a9c590e26eddb444e35c2a732fe678fad09f2b62b6143ad49485097c019",
+    "size": 6229123
+  }
+}
