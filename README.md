@@ -2,7 +2,7 @@
 
 Dead Node is the Windows helper for [Dead Studio](https://dead-studio.com). It runs AI work on your own PC.
 
-**[Download Dead Node 0.5.0 for Windows](https://github.com/oryxeleven/dead-node-releases/raw/main/Dead-Node-Setup-0.5.0.exe)** (x64 and ARM64)
+**[Download Dead Node 0.6.0 for Windows](https://github.com/oryxeleven/dead-node-releases/raw/main/Dead-Node-Setup-0.6.0.exe)** (x64 and ARM64)
 
 - Run the installer. It installs for your Windows user only and needs no administrator rights.
 - Dead Node is not code-signed yet, so Windows may show "Windows protected your PC". Choose **More info**, then **Run anyway**.
