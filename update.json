@@ -1,10 +1,10 @@
 {
-  "version": "0.6.0",
-  "notes": "Launcher can open your own programs on this PC once you allow them; native reviews of Windows builds; Dead Studio's look.",
-  "published": "2026-12-09",
+  "version": "0.6.1",
+  "notes": "Dead Node is now code-signed, so Windows knows it comes from Dead Pixel Crew. Otherwise the same as 0.6.0.",
+  "published": "2026-12-10",
   "windows": {
-    "url": "https://raw.githubusercontent.com/oryxeleven/dead-node-releases/main/Dead-Node-Setup-0.6.0.exe",
-    "sha256": "8eccfb76a1636f933cf7009a4ca86750125498b0bf32f4c2f4d9d90093eeb835",
-    "size": 6772905
+    "url": "https://raw.githubusercontent.com/oryxeleven/dead-node-releases/main/Dead-Node-Setup-0.6.1.exe",
+    "sha256": "56cd6159977a50d095ca628cfc045dfe33bace41547a0da9db4eac3232b9cbe7",
+    "size": 6808520
   }
 }
